@@ -1,0 +1,119 @@
+{
+  "title": "Escape Room Cristina - IES Zorrilla",
+  "description": "Juego interactivo con 5 pruebas para Cristina.",
+  "puzzles": [
+    {
+      "id": 1,
+      "location": "Pasillo segunda planta",
+      "type": "texto",
+      "question": "Encuentra el mensaje oculto en la redacción con letras en negrita.",
+      "answer": "ESCAPA DEL IES"
+    },
+    {
+      "id": 2,
+      "location": "Aula de las banderas",
+      "type": "texto",
+      "question": "Ordena las banderas y descifra la frase.",
+      "answer": "CRISTINNIN COGOLLOS"
+    },
+    {
+      "id": 3,
+      "location": "Escalera principal",
+      "type": "sudoku_colores",
+      "board": [
+        [
+          "R",
+          "❓",
+          "A",
+          "❓",
+          "M",
+          "❓",
+          "O",
+          "P",
+          "B"
+        ],
+        [
+          "V",
+          "R",
+          "❓",
+          "A",
+          "N",
+          "M",
+          "❓",
+          "B",
+          "❓"
+        ],
+        [
+          "❓",
+          "Y",
+          "R",
+          "V",
+          "❓",
+          "P",
+          "B",
+          "❓",
+          "N"
+        ],
+        [
+          "Y",
+          "A",
+          "❓",
+          "R",
+          "❓",
+          "B",
+          "N",
+          "❓",
+          "M"
+        ],
+        [
+          "❓",
+          "N",
+          "O",
+          "❓",
+          "B",
+          "R",
+          "❓",
+          "A",
+          "Y"
+        ]
+      ],
+      "questions": {
+        "1_2": "Verde",
+        "1_4": "Amarillo",
+        "1_6": "Negro",
+        "2_3": "Amarillo",
+        "2_7": "Rosa",
+        "2_9": "Naranja",
+        "3_1": "Azul",
+        "3_5": "Naranja",
+        "3_8": "Morado",
+        "4_3": "Verde",
+        "4_5": "Rosa",
+        "4_8": "Naranja",
+        "5_1": "Morado",
+        "5_4": "Rosa",
+        "5_7": "Verde"
+      }
+    },
+    {
+      "id": 4,
+      "location": "Puerta principal",
+      "type": "cifrado",
+      "cipher": "ROT13",
+      "text": "SVFPNY TRARENY QRY RFGNQB",
+      "answer": "FISCAL GENERAL DEL ESTADO"
+    },
+    {
+      "id": 5,
+      "location": "Biblioteca",
+      "type": "codigo_final",
+      "question": "Coloca los libros en orden para formar el código final.",
+      "answer": "0XXVI",
+      "alternate": [
+        "026",
+        "0XXVI"
+      ],
+      "final_message": "FELICES 26, CRISTINA"
+    }
+  ]
+}
